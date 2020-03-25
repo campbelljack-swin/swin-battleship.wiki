@@ -4,7 +4,9 @@ This is a Battleship project for the Development Project 1: Tools and Practices 
 
 # Overview
 
-This project is an implementation of Battleship; a game in which two players places ships in hidden locations on a grid, and take turns attempting to guess the locations chosen by the other player. Further details can be found in the Gameplay section of this wiki. 
+This project is an implementation of Battleship; a game in which two players places ships in hidden locations on a grid, and take turns attempting to guess the locations chosen by the other player. Further details can be found in the Gameplay section of this wiki.
+
+The project will target the mono platform on desktop computers. It will have basic graphical and audio presentation.
 
 # Wiki Contents
 ## [Game screens and flow](https://github.com/campbelljack-swin/swin-battleship/wiki/Game-Screens-and-Flow)
