@@ -17,3 +17,10 @@ A detailed description of the interactions a player will be able to have in the 
 The rules and mechanics of the game.
 ## [Assets](https://github.com/campbelljack-swin/swin-battleship/wiki/Assets)
 A list of the assets needed for the game.
+
+# Team and Credits
+### This project has been created by Team one of the Friday, 12:30 Tutorial for SWE20001:
+* John Campbell
+* Matthew Jackson
+* Rohan Kalanje
+* Steven Thomson
