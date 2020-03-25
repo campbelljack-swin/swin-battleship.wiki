@@ -14,3 +14,8 @@ Upon starting the game, the player will be greeted with the splash screen, this 
 ![Swin-Battleships - Menu Screen](https://i.imgur.com/nFlERzc.jpg)
 
 Once open, the player will have the option to navigate to play a game (two options of gameplay), change options for the game or quit the game, each option will fade the button options to black and then fade the screen to black before going into the next screen.
+
+# GamePlay:
+![Swin-Battleships - Game Play](https://i.imgur.com/QTOJB5I.jpg)
+
+Opening up a Player versus CPU will fade the screen into the above picture.  The player will be able to play a game form this screen, on the conclusion of a game, the screen will display the results of the game and fade back to the main menu.
