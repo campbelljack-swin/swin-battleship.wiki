@@ -1,4 +1,4 @@
-## Swin-Battleship by
+# Swin Battleship
 ## Team One:
 * John Campbell - 102557168
 * Matthew Jackson - 102381833
