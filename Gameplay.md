@@ -15,7 +15,7 @@ When placing pieces onto the board, none may overlap. Make sure that you and you
 
 **2. Taking a Turn**
 
-Once setup is complete each player takes their turn one after the other (or against the AI in solo play). You enter in the coordinates of where you would like your ships to fire on your opponent's board. You will then find out if you have hit or missed an enemy battleship. 
+Once setup is complete each player takes their turn one after the other (or against the AI in solo play). You enter in the coordinates of where you would like your ships to fire on your opponent's board. You will then find out if you have hit or missed an enemy battleship. After this, it will be the other player's (or the AI's) turn. 
 
 **3. Winning or Losing**
 
