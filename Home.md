@@ -1,4 +1,6 @@
-# Welcome to the swin-battleship wiki!
+# Welcome to the Swin-Battleship wiki!
+
+![Swin-Battleships](https://i.imgur.com/eYa59zw.jpg)
 
 This is a Battleship project for the Development Project 1: Tools and Practices class at Swinburne University.
 
