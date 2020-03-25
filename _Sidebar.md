@@ -1,4 +1,5 @@
 ## Index
+#### [Home](https://github.com/campbelljack-swin/swin-battleship/wiki)  
 #### [Game Screens and Flow](https://github.com/campbelljack-swin/swin-battleship/wiki/Game-Screens-and-Flow)  
 * [Description](https://github.com/campbelljack-swin/swin-battleship/wiki/Game-Screens-and-Flow#description)  
 * [Intro Screen](https://github.com/campbelljack-swin/swin-battleship/wiki/Game-Screens-and-Flow#intro-screen)  
