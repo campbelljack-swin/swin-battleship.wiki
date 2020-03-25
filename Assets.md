@@ -3,7 +3,7 @@ This wiki page contains all the files required for the game to function, this ca
 
 
 ## List of Game Assets
-### Graphical
+### Graphics
 * Player 1 Ship pieces
   * Carrier
   * Battleship
