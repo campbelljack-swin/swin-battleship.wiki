@@ -20,4 +20,4 @@ This wiki page contains all the files required for the game to function, this ca
 * Sound clips of Weapons firing
 * Sound clips of ships exploding
 * Sound clips of bombs hitting the ocean
-
+* Background images
