@@ -3,6 +3,7 @@ This wiki page contains all the files required for the game to function, this ca
 
 
 ## List of Game Assets
+### Graphical
 * Player 1 Ship pieces
   * Carrier
   * Battleship
@@ -17,7 +18,9 @@ This wiki page contains all the files required for the game to function, this ca
   * Patrol Boat
 * Targeted Area symbol
 * Area's destroyed players
+* Background images
+
+### Audio
 * Sound clips of Weapons firing
 * Sound clips of ships exploding
 * Sound clips of bombs hitting the ocean
-* Background images
