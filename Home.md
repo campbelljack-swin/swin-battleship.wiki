@@ -13,7 +13,7 @@ The project will target the mono platform on desktop computers. It will have bas
 An overview of the basic screens of the game and how a player can get between each.
 ## [User Interface](https://github.com/campbelljack-swin/swin-battleship/wiki/User-Interface)
 A detailed description of the interactions a player will be able to have in the game
-## Gameplay
+## [Gameplay](https://github.com/campbelljack-swin/swin-battleship/wiki/Gameplay)
 The rules and mechanics of the game.
 ## [Assets](https://github.com/campbelljack-swin/swin-battleship/wiki/Assets)
 A list of the assets needed for the game.
