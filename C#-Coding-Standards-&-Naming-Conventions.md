@@ -1,4 +1,3 @@
-# C# Coding Standards and Naming Conventions
 _This Wiki entry is a reference to a public reference document created by ktaranov on Github, find relevant reference links at the bottom of this page._
 
 | Object Name               | Notation   | Length | Plural | Prefix | Suffix | Abbreviation | Char Mask          | Underscores |
