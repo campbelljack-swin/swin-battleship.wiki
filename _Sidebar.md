@@ -21,3 +21,4 @@
 * [Graphics](https://github.com/campbelljack-swin/swin-battleship/wiki/Assets#graphics)
 * [Audio](https://github.com/campbelljack-swin/swin-battleship/wiki/Assets#audio)
 #### [Team and Credits](https://github.com/campbelljack-swin/swin-battleship/wiki/Team-and-Credits)  
+#### [Dovelopment Resources](https://github.com/campbelljack-swin/swin-battleship/wiki/C%23-Coding-Standards-&-Naming-Conventions)
