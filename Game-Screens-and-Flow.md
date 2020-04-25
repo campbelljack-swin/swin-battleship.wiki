@@ -53,6 +53,7 @@ Pressing escape during gameplay opens this menu, this opens up instantly.
 
 
 # Lose or Win Screen:
+![Swin-Battleships - Winner Screen](https://i.imgur.com/NNiqvrI.png)
 ![Swin-Battleships - Lose Screen](https://i.imgur.com/Jxxj3HC.png)
 
 You Lose or You Win is displayed on the screen upon winning or losing a game, a second menu will open to allow you to enter your details if you managed to get a high score.  This does not show for a few seconds after winning or losing a game and a sound clip is played to this menu.
