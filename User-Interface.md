@@ -1,6 +1,6 @@
 # Intro Screen
-* Play epic background music as the wallpaper animates and fades in and out to give the effect of an emerging submarine
-* User is guided through to the main menu with information about the developers of the game.
+* A loading screen is presented with progress of the actions taken in the background.
+* User is guided through to the main menu with a faded animation.
 # Main Menu
 * Unfold the options as the page is opened
 * When the user hovers over the options that is a fade animation that highlights the option
