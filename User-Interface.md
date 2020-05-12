@@ -1,21 +1,28 @@
 # Intro Screen
 * A loading screen is presented with progress of the actions taken in the background.
 * User is guided through to the main menu with a faded animation.
+* Startup sound is initiated.
 # Main Menu
-* Unfold the options as the page is opened
-* When the user hovers over the options that is a fade animation that highlights the option
+* The Options for the game are presented in the bottom left of the screen to allow easy navigational access.
 * Play a tone when the user clicks on an option
-## Options
-* Allow the user to mute the sound
-* play a sound when the user has stopped moving the mute scrollbar
+## Setup
+* Allow the pick from three different difficulty levels.
+## Scores
+* Show the scores of each player in a scoreboard to the right with easily readable white text and a tabular format.
+* Click anywhere on the screen to return back into the main menu.
+* If the player wins or loses after the in game screen it will allow the player to insert own high score into the system.
+## Quit
+* Let the user exit the game
 # In-Game
-* Once the user has created the option to play vs a player or vs a cpu the two boards fade in
-* Display the hits on the board once there is a click
-* play a tune sound for when the hit attacks a board and a different sound when it misses
-* Show parts of the hit battleship in red for the enemy
-* Show parts not hit and battleships in play in grey and hit parts of battleship in red
-* Play a chord when there is the players turn and a different chord when the AI is performing its turn.
-
+## Battle preparation
+* Once the user has pressed the play button the battle preparation screen begins.
+* A chord is played when the user has not placed all the ships in the sea.
+* The play button disappears and only appears again when all the ships are placed.
+* When the user clicks on a ship it highlights and the user can now place the ship in the sea. 
+## Game play
+* When the user clicks on a board piece it plays a loud chord and turns over the the other player/AI.
+* If the player guesses correctly the bomb sound effect will play out, if not then just the splashing of water effect will play.
+* When the enemy or the player have successfully bombed the whole ship another sound plays to signify the acchievement.
+* A sound is played when the player wins or loses.
 ## Controls
 * Allow the player to use mouse cursor to click on the squares of the board
-* Allow the player to use the num pad to click on the different ship to place 
